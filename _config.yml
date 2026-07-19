@@ -1,52 +1,31 @@
 title: Learning Studio
-description: 金融+AI复合型人才进阶之路 — 技术博客
+description: "金融+AI复合型人才进阶之路 — 技术博客"
 url: "https://gmjustforfun.github.io"
-baseurl: "/learn-tech-for-myself"
+baseurl: "/blog"
 theme: minima
-
 markdown: kramdown
 kramdown:
   input: GFM
-
 plugins:
   - jekyll-feed
   - jekyll-seo-tag
-
-# 只渲染首页和blog目录
-include:
-  - index.md
-
 exclude:
-  - CLAUDE.md
-  - plans/
-  - notes/
-  - projects/
-  - daily/
-  - scripts/
-  - .claude/
-  - "*.sh"
-  - "*.java"
-  - "*.class"
-  - "*.py"
-  - Gemfile
-  - Gemfile.lock
+  - src/
   - README.md
-  - bash.exe.stackdump
-
 defaults:
   - scope:
-      path: "blog/_posts/java"
+      path: "_posts/java"
     values:
       category: "Java进阶"
   - scope:
-      path: "blog/_posts/ai"
+      path: "_posts/ai"
     values:
       category: "AI/ML/LLM"
   - scope:
-      path: "blog/_posts/finance"
+      path: "_posts/finance"
     values:
       category: "金融业务"
   - scope:
-      path: "blog/_posts/career"
+      path: "_posts/career"
     values:
       category: "职业成长"
